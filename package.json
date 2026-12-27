@@ -1,0 +1,59 @@
+{
+  "name": "zenhancer-cli",
+  "version": "1.0.0",
+  "description": "CLI, SDK, and MCP server for ZEnhancer",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://enhancerfree.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Captain-Joeyy/zenhancer-cli"
+  },
+  "bugs": {
+    "url": "https://github.com/Captain-Joeyy/zenhancer-cli/issues"
+  },
+  "keywords": [
+    "photo enhancer",
+    "image upscaler",
+    "unblur image",
+    "unblur text",
+    "photo restoration",
+    "photo colorizer",
+    "sharpen image",
+    "denoise photo",
+    "remove image glare",
+    "background remover",
+    "developers & api",
+    "photo-enhancer",
+    "image-upscaler",
+    "4k-upscaler",
+    "zenhancer",
+    "mcp",
+    "cli",
+    "sdk",
+    "mcp-server",
+    "model-context-protocol"
+  ],
+  "bin": {
+    "zenhancer-cli": "./bin/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./mcp": "./src/mcp.js"
+  },
+  "files": [
+    "bin/cli.js",
+    "src/index.js",
+    "src/mcp.js",
+    "test/cli.test.js"
+  ],
+  "scripts": {
+    "test": "node --test test/cli.test.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
