@@ -22,7 +22,7 @@ jobs:
           IS_PRIVATE: ${{ github.event.repository.private }}
         run: |
           if [ "$IS_PRIVATE" = "true" ]; then
-            npm publish --access public
+            npm publish --access public --loglevel verbose
           else
-            npm publish --provenance --access public
+            npm publish --provenance --access public --loglevel verbose
           fi
